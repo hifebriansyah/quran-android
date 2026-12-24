@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="page">#F4F2EB</color>
+    <color name="brand">#30C2B1</color>
+    <!-- Only the window before the first frame; everything else is drawn by Compose (ui/Theme.kt). -->
+    <style name="Theme.Quran" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/page</item>
+    </style>
+</resources>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Only the app's name: the texts are in Strings.kt, because the language is a setting inside the app. -->
+<resources>
+    <string name="app_name" translatable="false">Quran</string>
+</resources>
