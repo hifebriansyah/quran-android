@@ -1,6 +1,6 @@
 # Quran for Android
 
-The native Android app of [quran.situs.id](https://quran.situs.id) (project `../quran`): the Quran with Arabic text, transliteration and a
+The native Android app of [quran.situs.id](https://quran.situs.id) (project `../quran-web`): the Quran with Arabic text, transliteration and a
 translation, in Indonesian and English, and the prayer times of Indonesia. Kotlin and Jetpack Compose, no WebView; Android 8.0 (API 26) and later.
 
 ## What it does
@@ -33,7 +33,7 @@ The release APK is signed with this machine's debug key, which is fine for insta
 
 | File | What it is |
 |---|---|
-| `app/src/main/assets/quran/` | The text, copied unchanged from `../quran/data` by `tools/sync_data.sh` |
+| `app/src/main/assets/quran/` | The text, copied unchanged from `../quran-web/data` by `tools/sync_data.sh` |
 | `Quran.kt` | Reads the files, splits off the bismillah, searches |
 | `Route.kt` | The pages and their addresses on the site |
 | `Recitation.kt` | The player (Media3) and its service |

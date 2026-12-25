@@ -3,7 +3,7 @@
 
     python3 tools/make_icons.py
 
-The icons come from lucide-react (../guru/node_modules, or the path given), the logo from ../quran/app/lib/logo.json.
+The icons come from lucide-react (../guru-web/node_modules, or the path given), the logo from ../quran-web/app/lib/logo.json.
 """
 import json
 import re
@@ -11,8 +11,8 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LUCIDE = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "guru/node_modules/lucide-react"
-LOGO = json.loads((ROOT.parent / "quran/app/lib/logo.json").read_text())
+LUCIDE = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "guru-web/node_modules/lucide-react"
+LOGO = json.loads((ROOT.parent / "quran-web/app/lib/logo.json").read_text())
 OUT = ROOT / "app/src/main/res/drawable"
 ICONS = ["search", "sun", "moon", "copy", "x", "play", "pause", "share", "image", "arrow-left", "chevron-left", "chevron-right", "chevron-up",
          "chevron-down", "layout-grid", "book-open", "clock", "map-pin", "loader-circle", "refresh-cw"]

@@ -109,7 +109,7 @@ fun PicturePage(model: QuranViewModel, route: Route.Picture, t: Strings, top: Dp
     }
 }
 
-// The card is laid out on 1080 by 1080, like the site's (../quran/app/components/AyatCanvas.tsx), and scaled to the size it is shown at.
+// The card is laid out on 1080 by 1080, like the site's (../quran-web/app/components/AyatCanvas.tsx), and scaled to the size it is shown at.
 private const val SIZE = 1080f
 private const val PAD = 90f
 private const val WIDTH = SIZE - 2 * PAD

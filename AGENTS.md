@@ -4,7 +4,7 @@ This is the Android app of quran. **It also has a website and an iOS version. Wh
 
 | Folder | What it is | Repo |
 |---|---|---|
-| `../quran` | website (quran.situs.id) | https://github.com/hifebriansyah/quran |
+| `../quran-web` | website (quran.situs.id) | https://github.com/hifebriansyah/quran-web |
 | `../quran-ios` | iOS app (Swift, SwiftUI) | https://github.com/hifebriansyah/quran-ios |
 
 - Nothing is shared by code: each project has its own copy, so every change has to be made by hand in each one.

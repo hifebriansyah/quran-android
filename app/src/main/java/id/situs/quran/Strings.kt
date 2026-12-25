@@ -1,6 +1,6 @@
 package id.situs.quran
 
-/** The wording of the app, in both languages; the same as ../quran/app/lib/i18n.ts. */
+/** The wording of the app, in both languages; the same as ../quran-web/app/lib/i18n.ts. */
 class Strings(
     val heading: String,
     val search: String,

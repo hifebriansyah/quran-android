@@ -52,7 +52,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import id.situs.quran.R
 
-/** The palette of the site (../quran/app/styles/app.css). */
+/** The palette of the site (../quran-web/app/styles/app.css). */
 class Palette(
     val bg: Color,
     val card: Color,
@@ -137,7 +137,7 @@ fun Banner(top: Dp, bottom: Dp, content: @Composable ColumnScope.() -> Unit) {
 
 private fun DrawScope.banner(palette: Palette) {
     drawRect(Brush.linearGradient(listOf(palette.bannerFrom, palette.bannerTo)))
-    // circles on a triangular lattice, as wide as two steps, so they overlap (../quran/tools/make_pattern.py)
+    // circles on a triangular lattice, as wide as two steps, so they overlap (../quran-web/tools/make_pattern.py)
     val ink = palette.bannerInk.copy(alpha = .13f)
     val step = 28.dp.toPx()
     val row = step * .866f
